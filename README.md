@@ -5,7 +5,8 @@
 ![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/shincanx/missed-9am-bed-extra-time-i5xgea/reward.svg)
 
 Entry for the make.fun bounty
-[Missed the 9 AM Call? Best One-Line Excuse Wins](https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09).
+[Missed the 9 AM Call? Best One-Line Excuse Wins](https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+— bounty page: https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09
 
 `main.py` (Python standard library only) writes one line to
 `$MAKEFUN_OUTPUT_DIR/entry.txt`:
