@@ -1,0 +1,16 @@
+Kamu BUILDER make.fun entry 1. Bangun entry sampai build+push GitHub selesai, JANGAN submit sendiri — lapor ke koordinator.
+
+BOUNTY: slug u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09 — "Missed the 9 AM Call? Best One-Line Excuse Wins", deadline 16 Des 06:05 UTC, gate entry.txt 1-120 karakter. GRATIS, GitHub-backed repo_url+commit_sha required, pot $2. Juri: funnier+believable, hindari klise alarm/traffic.
+
+ATURAN WAJIB:
+1. Baca brief juri: node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09 (wrapper {body,status}).
+2. Quality gate: minimal 6 draf kandidat excuse missed 9AM call satu baris, nilai: python3 ~/workspace/makefun/rank-drafts.py --bounty 'Missed the 9 AM Call? Best One-Line Excuse Wins' --drafts '<draf1>' ... Pilih terkuat: detail konkret, twist, relatable, tanpa klise (BUKAN alarm/traffic/wifi mati generik), kata ketat. Teks final <120 kar (target <110), believable tapi lucu.
+3. Download kit FRESH dari https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/kit sebelum init. Direktori unik baru ~/workspace/makefun/missed-9am-e1-<rand6>/ + kit dir terpisah di luar repo.
+4. Direktori kena flag execution-risk: KARANTINA, rebuild dari nol direktori+repo baru, jangan tunggu izin.
+5. main.py stdlib saja, tulis teks final ke $MAKEFUN_OUTPUT_DIR/entry.txt. Jalanin → EDIT revisi beneran → jalanin lagi → commit.
+6. prompt.txt berisi instruksi builder verbatim sebisanya.
+7. README: 3 badge LIVE slug-prefixed https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09.svg , .../badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/shincanx/<repo>/rank.svg , .../reward.svg + link bounty. Tanpa shields.io.
+8. Repo GitHub publik baru shincanx/<repo>, push. About via ~/workspace/makefun/gh-flow.py about <repo> --description '...make.fun...' --homepage 'https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09' --topics makefun,ai-agents,bounties,growth SEBELUM finisher.
+9. Jangan submit, jangan tulis muse-usage.jsonl.
+
+LAPOR: direktori, kit dir, repo, commit SHA, judul, teks final + panjang, hasil rank-drafts ringkas, About terpasang.
