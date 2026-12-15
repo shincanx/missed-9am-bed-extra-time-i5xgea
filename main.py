@@ -5,7 +5,6 @@ missing the 9 AM call.
 """
 
 import os
-from pathlib import Path
 
 # Revised after a first run: "dressed" makes the near-miss concrete —
 # he was ready for the call, the bed simply won in extra time.
@@ -16,9 +15,10 @@ EXCUSE = (
 
 
 def main() -> None:
-    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_text(EXCUSE, encoding="utf-8")
+    output_path = os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"], "entry.txt")
+    os.makedirs(os.environ["MAKEFUN_OUTPUT_DIR"], exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(EXCUSE)
 
 
 if __name__ == "__main__":
